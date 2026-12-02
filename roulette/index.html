@@ -5,10 +5,10 @@
 
 .career{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:0;margin:0 0 12px}.career li{background:#1b3653;border-radius:6px;padding:6px 2px;color:#bed2e1;font-size:14px;font-weight:750}.career [aria-current]{background:var(--cyan);color:#091d30}.abilities{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.ability{background:#081b31;border-radius:11px;padding:8px 10px;text-align:left;color:#c9d9e8}.ability strong{font-size:32px;color:white;font-variant-numeric:tabular-nums}.ability b{display:block;color:var(--cyan);font-size:14px;min-height:1.4em}.meter{height:5px;border-radius:5px;background:#283f58;overflow:hidden}.meter i{display:block;height:100%;background:var(--cyan);transition:width .35s}.ability:nth-child(2) i{background:var(--gold)}.glow{animation:flash .55s ease-out}.rare{color:var(--gold)}@keyframes flash{50%{box-shadow:0 0 25px #ffca65;border-color:var(--gold)}}.track{position:relative;overflow:hidden;border-radius:11px;margin:13px 0;background:repeating-linear-gradient(#a5443c 0 20px,#ffe3d2 21px 22px,#a5443c 23px 29px);height:62px;border-right:9px solid #fff}.runner{position:absolute;left:3%;top:8px;font-size:35px;transform:scaleX(-1)}.track.running .runner{animation:race 1.55s linear forwards}.track.finished .runner{left:85%}@keyframes race{to{left:85%}}.history{list-style:none;padding:0;margin:16px 0;text-align:left}.history li{display:flex;justify-content:space-between;gap:12px;padding:8px 4px;border-top:1px solid #355370;font-variant-numeric:tabular-nums}.history b{color:var(--cyan)}@media(prefers-reduced-motion:reduce){.meter i{transition:none}.glow,.track.running .runner{animation:none}}
 
-.machine{margin:10px 0;padding:9px;border:1px solid #476888;border-radius:14px;background:#071629}.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.reel{overflow:hidden;background:linear-gradient(#c5d8eb,#f5fbff 45%,#d6e5f3);color:#102440;border-radius:7px;text-align:center;padding:6px 1px}.reel span{display:block;font-size:11px;font-weight:800}.reel strong{display:block;font-size:clamp(16px,5vw,23px);line-height:34px;font-variant-numeric:tabular-nums}.reel.rolling strong{animation:roll .13s linear infinite}.reel.landed strong{animation:land .24s ease-out}.growth{color:var(--cyan);font-weight:800}.training-track{height:48px;margin:9px 0;border-right:0}.training-track .runner{left:42%;top:2px;font-size:29px}.training-track.training{animation:lanes .6s linear infinite;background:repeating-linear-gradient(90deg,#ad5147 0 48px,#bf6155 49px 50px)}.training-track.training .runner{animation:stride .22s ease-in-out infinite alternate}.track.running .runner>span{display:block;animation:stride .22s ease-in-out infinite alternate}.focus-hint{font-size:13px;color:#b9d0e3;margin:0 0 10px}@keyframes roll{from{transform:translateY(-10px);opacity:.5}to{transform:translateY(10px);opacity:.85}}@keyframes land{50%{transform:scale(1.13)}}@keyframes stride{to{translate:3px -4px;rotate:7deg}}@keyframes lanes{to{background-position:-50px 0}}@media(prefers-reduced-motion:reduce){.training-track.training,.training-track.training .runner,.track.running .runner>span,.reel.rolling strong,.reel.landed strong{animation:none}}
+.machine{margin:10px 0;padding:9px;border:1px solid #476888;border-radius:14px;background:#071629}.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.reel{overflow:hidden;background:linear-gradient(#c5d8eb,#f5fbff 45%,#d6e5f3);color:#102440;border-radius:7px;text-align:center;padding:6px 1px}.reel span{display:block;font-size:11px;font-weight:800}.reel strong{display:block;font-size:clamp(16px,5vw,23px);line-height:34px;font-variant-numeric:tabular-nums}.reel.rolling .rolling-face{animation:roll var(--reel-step) ease-out both}.reel.landed strong{animation:land .24s ease-out}.growth{color:var(--cyan);font-weight:800}.training-track{height:48px;margin:9px 0;border-right:0}.training-track .runner{left:42%;top:2px;font-size:29px}.training-track.training{animation:lanes .6s linear infinite;background:repeating-linear-gradient(90deg,#ad5147 0 48px,#bf6155 49px 50px)}.training-track.training .runner{animation:stride .22s ease-in-out infinite alternate}.track.running .runner>span{display:block;animation:stride .22s ease-in-out infinite alternate}.focus-hint{font-size:13px;color:#b9d0e3;margin:0 0 10px}@keyframes roll{from{transform:translateY(-15px);opacity:.5}65%,to{transform:translateY(0);opacity:1}}@keyframes land{50%{transform:scale(1.13)}}@keyframes stride{to{translate:3px -4px;rotate:7deg}}@keyframes lanes{to{background-position:-50px 0}}@media(prefers-reduced-motion:reduce){.training-track.training,.training-track.training .runner,.track.running .runner>span,.reel.rolling strong,.reel.landed strong{animation:none}}
 .machine{position:relative;--result:#88a5c1}.machine[data-grade="1"]{--result:#adbac8}.machine[data-grade="2"]{--result:#8bbfff}.machine[data-grade="3"]{--result:#68efd0}.machine[data-grade="4"]{--result:#ffd277}.machine[data-grade="5"]{--result:#e8abff}.machine[data-grade]{border-color:var(--result);box-shadow:0 0 15px color-mix(in srgb,var(--result) 28%,transparent)}.machine[data-grade] .reel:first-child{background:linear-gradient(#f5fbff,var(--result))}#outcome-reel{font-size:clamp(12px,3.7vw,20px)}.grade{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:8px;color:var(--result);font-weight:800;font-size:13px}.grade-bar{display:flex;gap:3px}.grade-bar i{width:13px;height:6px;background:#324761;border-radius:2px}.grade-bar i.on{background:var(--result)}.cutin{position:absolute;z-index:2;inset:6px;display:grid;place-content:center;gap:5px;pointer-events:none;color:#0a1628;text-shadow:0 1px #fff8;border:2px solid white;border-radius:9px;background:repeating-linear-gradient(115deg,#fff5 0 7px,transparent 8px 18px),linear-gradient(105deg,#fff,var(--result) 58%,#fff);animation:cutin .94s both}.cutin strong{font-size:clamp(26px,7vw,40px);line-height:1;font-weight:950;letter-spacing:.12em}.cutin span{font-size:13px;font-weight:800}@keyframes cutin{0%{opacity:0;transform:translateX(-12%) skewX(-9deg)}18%,76%{opacity:1;transform:translateX(0) skewX(0)}100%{opacity:0;transform:translateX(10%) skewX(-9deg)}}
 </style></head>
-<body><main><header><div class="brand">蒼のストライド</div><h1>ドパガキ専用<br>育成ルーレット</h1><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
+<body><main><header><div class="brand">蒼のストライド</div><h1>育成ルーレット</h1><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
 <section class="panel" id="game" aria-label="ルーレット育成">
 <ol class="career" id="career" aria-label="育成の進み具合"><li>中学</li><li>高校</li><li>大学</li><li>実業団</li></ol>
 <div class="score"><span id="stage"></span><span>練習 <b id="round">0 / 3</b></span></div>
@@ -104,23 +104,32 @@ function spin(){
  $('status').classList.remove('rare'); $('status').textContent='練習中…';
  const values=[sector.name,'+'+speed,'+'+stamina];
  if(!reduced) $('training-track').classList.add('training');
- let tick=0;
- const cycle=reduced?null:window.setInterval(()=>{
-  tick++;
-  for(const [i,reel] of reels.entries()){
-   if(!reel.parentElement.classList.contains('rolling'))continue;
-   const preview=sectors[(tick+i*2)%sectors.length];
-   reel.textContent=i===0?preview.name:'+'+preview[i===1?'speed':'stamina'];
-  }
- },75);
+ const stops=[55,55,65,85,115,155,210,275];
+ const leadFrame=46;
  for(const [i,reel] of reels.entries()){
-  if(!reduced)reel.parentElement.classList.add('rolling');
-  window.setTimeout(()=>{
-   reel.textContent=values[i];reel.parentElement.className='reel landed';
-  },reduced?0:600+i*220);
+  const finishReel=()=>{
+   reel.textContent=values[i];
+   reel.parentElement.className='reel landed';
+   if(i===reels.length-1)commitResult();
+  };
+  if(reduced){finishReel();continue;}
+  reel.parentElement.classList.add('rolling');
+  let step=-i*5;
+  function advance(){
+   if(step===stops.length){finishReel();return;}
+   const preview=sectors[(step+i*5+i*2)%sectors.length];
+   const delay=step<0?leadFrame:stops[step];
+   reel.textContent=i===0?preview.name:'+'+preview[i===1?'speed':'stamina'];
+   reel.style.setProperty('--reel-step',delay+'ms');
+   reel.classList.remove('rolling-face');
+   void reel.offsetWidth;
+   reel.classList.add('rolling-face');
+   step++;
+   window.setTimeout(advance,delay);
+  }
+  advance();
  }
- window.setTimeout(()=>{
-  if(cycle!==null)window.clearInterval(cycle);
+ function commitResult(){
   $('training-track').classList.remove('training');
   state.speed+=speed;state.stamina+=stamina;state.round++;state.busy=false;
   state.delta={speed,stamina};
@@ -139,7 +148,7 @@ function spin(){
    $('cutin').hidden=false;
   }
   draw();
- },reduced?0:1070);
+ }
 }
 function finish(){
  state.busy=true;
