@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08172c"><meta name="description" content="練習ルーレットで、中学から実業団まで1500mに挑戦。蒼のストライドの無料ブラウザ体験。"><title>育成ルーレット | 蒼のストライド</title>
+<html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08172c"><meta name="description" content="練習ルーレットで、中学から実業団まで1500mに挑戦。無料のブラウザゲーム。"><title>育成ルーレット</title>
 <style>
 :root{color-scheme:dark;--ink:#08172c;--panel:#102440;--cyan:#66e9e0;--gold:#ffbe55}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#193c61,var(--ink) 58%);min-height:100svh;color:#f7fbff;font-family:system-ui,sans-serif}main{max-width:470px;margin:auto;padding:21px 18px 32px}header{margin-bottom:15px}.brand{color:var(--cyan);font-weight:800}h1{margin:3px 0;font-size:clamp(29px,8vw,38px);letter-spacing:-.04em}p{margin:5px 0 0;line-height:1.5;color:#c9d9e8}button,a{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}:focus-visible{outline:3px solid white;outline-offset:3px}.panel{background:#102440;border:1px solid #355370;border-radius:20px;padding:15px;text-align:center}.score{display:flex;justify-content:space-around;font-weight:750;font-size:15px;color:#b9d0e3}.score b{color:white;margin-left:4px}.status{min-height:45px;display:grid;align-content:center;color:#f3f9ff;font-weight:700}.choices{display:flex;gap:7px;margin:10px 0}.choices button,.secondary{border:1px solid #557591;background:#1b3653;color:#fff;border-radius:11px;min-height:44px;padding:7px 10px}.choices button{flex:1}.choices button[aria-pressed=true]{background:#174756;border-color:var(--cyan);color:var(--cyan)}.action,.store{display:block;width:100%;min-height:49px;border:0;border-radius:12px;background:var(--cyan);color:#091d30;font-weight:900;padding:12px;text-decoration:none}.store{background:var(--gold);margin-top:15px}.finish:not([hidden]) + .foot{display:none}.foot{margin-top:13px;text-align:center;font-size:14px}.foot a{color:#c4e1ee}.finish h2{margin:6px 0}.time{font-size:clamp(48px,14vw,72px);font-weight:900;line-height:1.1;color:var(--cyan);font-variant-numeric:tabular-nums}.end-buttons{display:flex;gap:8px;margin-top:10px}.end-buttons button{flex:1}[hidden]{display:none!important}
 
@@ -7,7 +7,7 @@
 
 .machine{margin:10px 0;padding:9px;border:1px solid #476888;border-radius:14px;background:#071629}.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.reel{overflow:hidden;background:linear-gradient(#c5d8eb,#f5fbff 45%,#d6e5f3);color:#102440;border-radius:7px;text-align:center;padding:6px 1px}.reel span{display:block;font-size:11px;font-weight:800}.reel strong{display:block;font-size:clamp(16px,5vw,23px);line-height:34px;font-variant-numeric:tabular-nums}.reel.rolling .rolling-face{animation:roll var(--reel-step) ease-out both}.reel.landed strong{animation:land .24s ease-out}.growth{color:var(--cyan);font-weight:800}.training-track{height:48px;margin:9px 0;border-right:0}.training-track .runner{left:42%;top:2px;font-size:29px}.training-track.training{animation:lanes .6s linear infinite;background:repeating-linear-gradient(90deg,#ad5147 0 48px,#bf6155 49px 50px)}.training-track.training .runner{animation:stride .22s ease-in-out infinite alternate}.track.running .runner>span{display:block;animation:stride .22s ease-in-out infinite alternate}.focus-hint{font-size:13px;color:#b9d0e3;margin:0 0 10px}@keyframes roll{from{transform:translateY(-15px);opacity:.5}65%,to{transform:translateY(0);opacity:1}}@keyframes land{50%{transform:scale(1.13)}}@keyframes stride{to{translate:3px -4px;rotate:7deg}}@keyframes lanes{to{background-position:-50px 0}}@media(prefers-reduced-motion:reduce){.training-track.training,.training-track.training .runner,.track.running .runner>span,.reel.rolling strong,.reel.landed strong{animation:none}}
 .machine{position:relative;--result:#88a5c1}.machine[data-grade="1"]{--result:#adbac8}.machine[data-grade="2"]{--result:#8bbfff}.machine[data-grade="3"]{--result:#68efd0}.machine[data-grade="4"]{--result:#ffd277}.machine[data-grade="5"]{--result:#e8abff}.machine[data-grade]{border-color:var(--result);box-shadow:0 0 15px color-mix(in srgb,var(--result) 28%,transparent)}.machine[data-grade] .reel:first-child{background:linear-gradient(#f5fbff,var(--result))}#outcome-reel{font-size:clamp(12px,3.7vw,20px)}.grade{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:8px;color:var(--result);font-weight:800;font-size:13px}.grade-bar{display:flex;gap:3px}.grade-bar i{width:13px;height:6px;background:#324761;border-radius:2px}.grade-bar i.on{background:var(--result)}.cutin{position:absolute;z-index:2;inset:6px;display:grid;place-content:center;gap:5px;pointer-events:none;color:#0a1628;text-shadow:0 1px #fff8;border:2px solid white;border-radius:9px;background:repeating-linear-gradient(115deg,#fff5 0 7px,transparent 8px 18px),linear-gradient(105deg,#fff,var(--result) 58%,#fff);animation:cutin .94s both}.cutin strong{font-size:clamp(26px,7vw,40px);line-height:1;font-weight:950;letter-spacing:.12em}.cutin span{font-size:13px;font-weight:800}@keyframes cutin{0%{opacity:0;transform:translateX(-12%) skewX(-9deg)}18%,76%{opacity:1;transform:translateX(0) skewX(0)}100%{opacity:0;transform:translateX(10%) skewX(-9deg)}}
-header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margin:5px 0;font-size:20px}.app-promo{margin-top:15px;padding:15px;text-align:center;border-radius:14px;border:1px solid #5481ac;background:linear-gradient(135deg,#1b4064,#102440)}.app-promo strong{font-size:23px}.finish:not([hidden])+.app-promo{display:none}.app-promo .store{margin-top:10px}
+header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.app-promo{margin-top:15px;padding:15px;text-align:center;border-radius:14px;border:1px solid #5481ac;background:linear-gradient(135deg,#1b4064,#102440)}.app-promo strong{font-size:23px}.finish:not([hidden])+.app-promo{display:none}.app-promo .store{margin-top:10px}
 .race-scene{position:relative;height:166px;margin:12px 0 8px;border:1px solid #527d9b;border-radius:12px;overflow:hidden;background:linear-gradient(#163a60,#3d7493 36%,#286056 36%,#286056 42%,#ac4d42 42%);isolation:isolate}
 .race-scene::before{content:"";position:absolute;inset:42% 0 0;background:repeating-linear-gradient(transparent 0 22px,#fff8 23px 24px)}
 .race-scene::after{content:"";position:absolute;inset:42% auto 0 88%;width:10px;background:conic-gradient(#fff 25%,#19283d 0 50%,#fff 0 75%,#19283d 0) 0 0/10px 10px}
@@ -31,8 +31,9 @@ header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margi
 @keyframes stride-cycle{from{rotate:-45deg}to{rotate:45deg}}
 @keyframes runner-bob{to{translate:0 -3px}}
 @media(prefers-reduced-motion:reduce){.race-scene.running .sprinter,.race-scene.running .athlete,.race-scene.running .arm,.race-scene.running .leg{animation:none}}
+.career-summary{text-align:center;padding:12px;margin-top:12px;border:1px solid #5481ac;border-radius:12px;background:#081b31}.career-summary strong{color:var(--cyan)}.career-summary.record{border-color:var(--gold);box-shadow:0 0 18px #ffbe5544}.career-summary.record strong{color:var(--gold)}
 </style></head>
-<body><main><header><h1 class="brand">蒼のストライド</h1><h2 class="web-title">育成ルーレット</h2><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
+<body><main><header><h1 class="brand">育成ルーレット</h1><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
 <section class="panel" id="game" aria-label="ルーレット育成">
 <ol class="career" id="career" aria-label="育成の進み具合"><li>中学</li><li>高校</li><li>大学</li><li>実業団</li></ol>
 <div class="score"><span id="stage"></span><span>練習 <b id="round">0 / 3</b></span></div>
@@ -59,9 +60,9 @@ header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margi
 <div class="time" id="time"></div><p id="report"></p>
 <ol class="history" id="history" aria-label="年代別の記録"></ol>
 <button id="continue" class="action">次へ</button>
-<div id="complete" hidden><div class="app-promo"><strong>蒼のストライド</strong><p>次はトラック・駅伝・マラソンへ。iPhone版で自分の選手を育てよう。</p><a class="store" href="https://apps.apple.com/jp/app/id6827359750">App Storeで見る</a></div><div class="end-buttons"><button id="retry" class="secondary">もう一度</button><button id="share" class="secondary">結果をシェア</button></div></div>
+<div id="complete" hidden><div class="career-summary"><strong id="best-label"></strong><p id="career-growth"></p></div><div class="app-promo"><strong>iPhone版で遊ぶ</strong><p>次はトラック・駅伝・マラソンへ。iPhone版で自分の選手を育てよう。</p><a class="store" href="https://apps.apple.com/jp/app/id6827359750">App Storeで見る</a></div><div class="end-buttons"><button id="retry" class="secondary">もう一度</button><button id="share" class="secondary">結果をシェア</button></div></div>
 </section>
-<aside class="app-promo" aria-label="iPhone版の紹介"><strong>蒼のストライド</strong><p>中学から実業団まで。トラック、駅伝、マラソンに挑もう。</p><a class="store" href="https://apps.apple.com/jp/app/id6827359750">App Storeで見る</a></aside>
+<aside class="app-promo" aria-label="iPhone版の紹介"><strong>iPhone版で遊ぶ</strong><p>中学から実業団まで。トラック、駅伝、マラソンに挑もう。</p><a class="store" href="https://apps.apple.com/jp/app/id6827359750">App Storeで見る</a></aside>
 </main><script>
 'use strict';
 const $ = id => document.getElementById(id);
@@ -75,6 +76,23 @@ const sectors = [
 ];
 const choiceButtons = [...document.querySelectorAll('[data-focus]')];
 const grades=[4,2,1,2,5,3];
+const growthSpread=[4,3,1,3,5,3];
+function variedGrowth(base,spread){
+ return Math.max(1,base+Math.floor(Math.random()*(2*spread+1))-spread);
+}
+function formatTime(hundredths){
+ return Math.floor(hundredths/6000)+':'+((hundredths%6000)/100).toFixed(2).padStart(5,'0');
+}
+function showCareerBest(hundredths){
+ let previous=0;
+ const key='roulette1500Best';
+ try{previous=Number(localStorage.getItem(key))||0;}catch{}
+ const improved=!previous||hundredths<previous;
+ if(improved){try{localStorage.setItem(key,String(hundredths));}catch{}}
+ $('best-label').textContent=(improved?(previous?'自己ベスト更新':'初の自己ベスト'):'自己ベスト')+' '+formatTime(improved?hundredths:previous);
+ $('best-label').parentElement.classList.toggle('record',improved);
+ $('career-growth').textContent='全12回の練習で スピード +'+(state.speed-40)+' ／ スタミナ +'+(state.stamina-40);
+}
 $('cutin').addEventListener('animationend',()=>{$('cutin').hidden=true;});
 const weights = [15,20,12,20,5,28];
 const stages=['中学','高校','大学','実業団'];
@@ -123,8 +141,8 @@ function spin(){
  let ticket=Math.random()*100,index=0;
  while(index<weights.length-1&&ticket>=weights[index]){ticket-=weights[index];index++;}
  const sector=sectors[index],bonus=index===2?0:4;
- const speed=sector.speed+(state.focus==='speed'?bonus:state.focus==='balance'?bonus/2:0);
- const stamina=sector.stamina+(state.focus==='stamina'?bonus:state.focus==='balance'?bonus/2:0);
+ const speed=variedGrowth(sector.speed,growthSpread[index])+(state.focus==='speed'?bonus:state.focus==='balance'?bonus/2:0);
+ const stamina=variedGrowth(sector.stamina,growthSpread[index])+(state.focus==='stamina'?bonus:state.focus==='balance'?bonus/2:0);
  state.busy=true;state.delta={};draw();clearReels();
  $('status').classList.remove('rare'); $('status').textContent='練習中…';
  const values=[sector.name,'+'+speed,'+'+stamina];
@@ -216,7 +234,7 @@ function finish(){
  }
  window.setTimeout(()=>{
   cue.textContent='ゴール！ '+rank+'着 / '+racers.length+'人';
-  state.time=Math.floor(hundredths/6000)+':'+((hundredths%6000)/100).toFixed(2).padStart(5,'0');
+  state.time=formatTime(hundredths);
   const previous=state.history.at(-1);
   state.history.push({stage:stages[state.stage],time:state.time,hundredths});
   track.className='race-scene finished';
@@ -232,6 +250,7 @@ function finish(){
   }
   $('history').hidden=false; const final=state.stage===stages.length-1;
   $('complete').hidden=!final; $('continue').hidden=final;
+  if(final) showCareerBest(hundredths);
   if(!final) $('continue').textContent=stages[state.stage+1]+'へ進む';
   state.busy=false;
  },reduced?0:Math.round(3450+(Math.max(...racers.map(racer=>racer.seconds))-fastest)*36));
@@ -248,7 +267,7 @@ $('spin').addEventListener('click',spin);
 $('retry').addEventListener('click',()=>{reset();$('spin').focus();});
 $('share').addEventListener('click',()=>{
  const link='https://ryohotehama.github.io/roulette/';
- const message='蒼のストライド 育成ルーレット｜実業団ラスト1500m '+state.time+' #蒼のストライド';
+ const message='育成ルーレット｜実業団ラスト1500m '+state.time;
  window.open('https://x.com/intent/tweet?'+new URLSearchParams({text:message,url:link}), '_blank','noopener,noreferrer');
 });
 reset();
