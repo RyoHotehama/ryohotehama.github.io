@@ -1,9 +1,11 @@
 <!doctype html>
 <html lang="ja"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#08172c"><meta name="description" content="練習ルーレットで、中学から実業団まで1500mに挑戦。蒼のストライドの無料ブラウザ体験。"><title>育成ルーレット | 蒼のストライド</title>
 <style>
-:root{color-scheme:dark;--ink:#08172c;--panel:#102440;--cyan:#66e9e0;--gold:#ffbe55}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#193c61,var(--ink) 58%);min-height:100svh;color:#f7fbff;font-family:system-ui,sans-serif}main{max-width:470px;margin:auto;padding:21px 18px 32px}header{margin-bottom:15px}.brand{color:var(--cyan);font-weight:800}h1{margin:3px 0;font-size:clamp(29px,8vw,38px);letter-spacing:-.04em}p{margin:5px 0 0;line-height:1.5;color:#c9d9e8}button,a{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}:focus-visible{outline:3px solid white;outline-offset:3px}.panel{background:#102440;border:1px solid #355370;border-radius:20px;padding:15px;text-align:center}.score{display:flex;justify-content:space-around;font-weight:750;font-size:15px;color:#b9d0e3}.score b{color:white;margin-left:4px}.wheel-wrap{position:relative;width:clamp(205px,60vw,272px);aspect-ratio:1;margin:18px auto 9px}.wheel{width:100%;height:100%;position:relative;border:5px solid #d8edf4;border-radius:50%;background:conic-gradient(from -30deg,#166477 0 60deg,#274b82 60deg 120deg,#82464b 120deg 180deg,#215a65 180deg 240deg,#705021 240deg 300deg,#246183 300deg);transition:transform 1.22s cubic-bezier(.1,.72,.16,1);box-shadow:0 6px 24px #0007}.pointer{position:absolute;left:50%;top:-10px;transform:translateX(-50%);z-index:1;border-inline:10px solid transparent;border-top:21px solid var(--gold);filter:drop-shadow(0 2px 2px #0009)}.slice{position:absolute;translate:-50% -50%;font-size:clamp(13px,3.8vw,16px);font-weight:850;color:#fff;white-space:nowrap;text-shadow:0 1px 4px #000}.center{position:absolute;left:50%;top:50%;translate:-50% -50%;width:27%;aspect-ratio:1;border-radius:50%;display:grid;place-items:center;background:#0a1d34;border:2px solid #bde9ef;color:var(--cyan);font-size:14px;font-weight:900;pointer-events:none}.status{min-height:45px;display:grid;align-content:center;color:#f3f9ff;font-weight:700}.choices{display:flex;gap:7px;margin:10px 0}.choices button,.secondary{border:1px solid #557591;background:#1b3653;color:#fff;border-radius:11px;min-height:44px;padding:7px 10px}.choices button{flex:1}.choices button[aria-pressed=true]{background:#174756;border-color:var(--cyan);color:var(--cyan)}.action,.store{display:block;width:100%;min-height:49px;border:0;border-radius:12px;background:var(--cyan);color:#091d30;font-weight:900;padding:12px;text-decoration:none}.store{background:var(--gold);margin-top:15px}.finish:not([hidden]) + .foot{display:none}.foot{margin-top:13px;text-align:center;font-size:14px}.foot a{color:#c4e1ee}.finish h2{margin:6px 0}.time{font-size:clamp(48px,14vw,72px);font-weight:900;line-height:1.1;color:var(--cyan);font-variant-numeric:tabular-nums}.end-buttons{display:flex;gap:8px;margin-top:10px}.end-buttons button{flex:1}[hidden]{display:none!important}@media(prefers-reduced-motion:reduce){.wheel{transition:none}}
+:root{color-scheme:dark;--ink:#08172c;--panel:#102440;--cyan:#66e9e0;--gold:#ffbe55}*{box-sizing:border-box}body{margin:0;background:radial-gradient(ellipse at top,#193c61,var(--ink) 58%);min-height:100svh;color:#f7fbff;font-family:system-ui,sans-serif}main{max-width:470px;margin:auto;padding:21px 18px 32px}header{margin-bottom:15px}.brand{color:var(--cyan);font-weight:800}h1{margin:3px 0;font-size:clamp(29px,8vw,38px);letter-spacing:-.04em}p{margin:5px 0 0;line-height:1.5;color:#c9d9e8}button,a{font:inherit}button{cursor:pointer}button:disabled{cursor:default;opacity:.55}:focus-visible{outline:3px solid white;outline-offset:3px}.panel{background:#102440;border:1px solid #355370;border-radius:20px;padding:15px;text-align:center}.score{display:flex;justify-content:space-around;font-weight:750;font-size:15px;color:#b9d0e3}.score b{color:white;margin-left:4px}.status{min-height:45px;display:grid;align-content:center;color:#f3f9ff;font-weight:700}.choices{display:flex;gap:7px;margin:10px 0}.choices button,.secondary{border:1px solid #557591;background:#1b3653;color:#fff;border-radius:11px;min-height:44px;padding:7px 10px}.choices button{flex:1}.choices button[aria-pressed=true]{background:#174756;border-color:var(--cyan);color:var(--cyan)}.action,.store{display:block;width:100%;min-height:49px;border:0;border-radius:12px;background:var(--cyan);color:#091d30;font-weight:900;padding:12px;text-decoration:none}.store{background:var(--gold);margin-top:15px}.finish:not([hidden]) + .foot{display:none}.foot{margin-top:13px;text-align:center;font-size:14px}.foot a{color:#c4e1ee}.finish h2{margin:6px 0}.time{font-size:clamp(48px,14vw,72px);font-weight:900;line-height:1.1;color:var(--cyan);font-variant-numeric:tabular-nums}.end-buttons{display:flex;gap:8px;margin-top:10px}.end-buttons button{flex:1}[hidden]{display:none!important}
 
-.career{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:0;margin:0 0 12px}.career li{background:#1b3653;border-radius:6px;padding:6px 2px;color:#bed2e1;font-size:14px;font-weight:750}.career [aria-current]{background:var(--cyan);color:#091d30}.abilities{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.ability{background:#081b31;border-radius:11px;padding:8px 10px;text-align:left;color:#c9d9e8}.ability strong{font-size:32px;color:white;font-variant-numeric:tabular-nums}.ability b{color:var(--cyan);font-size:16px}.meter{height:5px;border-radius:5px;background:#283f58;overflow:hidden}.meter i{display:block;height:100%;background:var(--cyan);transition:width .35s}.ability:nth-child(2) i{background:var(--gold)}.glow{animation:flash .55s ease-out}.rare{color:var(--gold)}@keyframes flash{50%{box-shadow:0 0 25px #ffca65;border-color:var(--gold)}}.track{position:relative;overflow:hidden;border-radius:11px;margin:13px 0;background:repeating-linear-gradient(#a5443c 0 20px,#ffe3d2 21px 22px,#a5443c 23px 29px);height:62px;border-right:9px solid #fff}.runner{position:absolute;left:3%;top:8px;font-size:35px;transform:scaleX(-1)}.track.running .runner{animation:race 1.55s linear forwards}.track.finished .runner{left:85%}@keyframes race{to{left:85%}}.history{list-style:none;padding:0;margin:16px 0;text-align:left}.history li{display:flex;justify-content:space-between;gap:12px;padding:8px 4px;border-top:1px solid #355370;font-variant-numeric:tabular-nums}.history b{color:var(--cyan)}@media(prefers-reduced-motion:reduce){.meter i{transition:none}.glow,.track.running .runner{animation:none}}
+.career{list-style:none;display:grid;grid-template-columns:repeat(4,1fr);gap:5px;padding:0;margin:0 0 12px}.career li{background:#1b3653;border-radius:6px;padding:6px 2px;color:#bed2e1;font-size:14px;font-weight:750}.career [aria-current]{background:var(--cyan);color:#091d30}.abilities{display:grid;grid-template-columns:1fr 1fr;gap:8px;margin-top:10px}.ability{background:#081b31;border-radius:11px;padding:8px 10px;text-align:left;color:#c9d9e8}.ability strong{font-size:32px;color:white;font-variant-numeric:tabular-nums}.ability b{display:block;color:var(--cyan);font-size:14px;min-height:1.4em}.meter{height:5px;border-radius:5px;background:#283f58;overflow:hidden}.meter i{display:block;height:100%;background:var(--cyan);transition:width .35s}.ability:nth-child(2) i{background:var(--gold)}.glow{animation:flash .55s ease-out}.rare{color:var(--gold)}@keyframes flash{50%{box-shadow:0 0 25px #ffca65;border-color:var(--gold)}}.track{position:relative;overflow:hidden;border-radius:11px;margin:13px 0;background:repeating-linear-gradient(#a5443c 0 20px,#ffe3d2 21px 22px,#a5443c 23px 29px);height:62px;border-right:9px solid #fff}.runner{position:absolute;left:3%;top:8px;font-size:35px;transform:scaleX(-1)}.track.running .runner{animation:race 1.55s linear forwards}.track.finished .runner{left:85%}@keyframes race{to{left:85%}}.history{list-style:none;padding:0;margin:16px 0;text-align:left}.history li{display:flex;justify-content:space-between;gap:12px;padding:8px 4px;border-top:1px solid #355370;font-variant-numeric:tabular-nums}.history b{color:var(--cyan)}@media(prefers-reduced-motion:reduce){.meter i{transition:none}.glow,.track.running .runner{animation:none}}
+
+.machine{margin:10px 0;padding:9px;border:1px solid #476888;border-radius:14px;background:#071629}.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.reel{overflow:hidden;background:linear-gradient(#c5d8eb,#f5fbff 45%,#d6e5f3);color:#102440;border-radius:7px;text-align:center;padding:6px 1px}.reel span{display:block;font-size:11px;font-weight:800}.reel strong{display:block;font-size:clamp(16px,5vw,23px);line-height:34px;font-variant-numeric:tabular-nums}.reel.rolling strong{animation:roll .13s linear infinite}.reel.landed strong{animation:land .24s ease-out}.machine.jackpot{border-color:var(--gold);box-shadow:0 0 16px #ffbe554f}.machine.jackpot .reel:first-child{background:linear-gradient(#ffe8a8,#ffbe55)}.growth{color:var(--cyan);font-weight:800}.training-track{height:48px;margin:9px 0;border-right:0}.training-track .runner{left:42%;top:2px;font-size:29px}.training-track.training{animation:lanes .6s linear infinite;background:repeating-linear-gradient(90deg,#ad5147 0 48px,#bf6155 49px 50px)}.training-track.training .runner{animation:stride .22s ease-in-out infinite alternate}.track.running .runner>span{display:block;animation:stride .22s ease-in-out infinite alternate}.focus-hint{font-size:13px;color:#b9d0e3;margin:0 0 10px}@keyframes roll{from{transform:translateY(-10px);opacity:.5}to{transform:translateY(10px);opacity:.85}}@keyframes land{50%{transform:scale(1.13)}}@keyframes stride{to{translate:3px -4px;rotate:7deg}}@keyframes lanes{to{background-position:-50px 0}}@media(prefers-reduced-motion:reduce){.training-track.training,.training-track.training .runner,.track.running .runner>span,.reel.rolling strong,.reel.landed strong{animation:none}}
 </style></head>
 <body><main><header><div class="brand">蒼のストライド</div><h1>ドパガキ専用<br>育成ルーレット</h1><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
 <section class="panel" id="game" aria-label="ルーレット育成">
@@ -13,13 +15,19 @@
  <div class="ability"><span>スピード</span><div><strong id="speed">40</strong> <b id="speed-delta"></b></div><div class="meter" aria-hidden="true"><i id="speed-bar"></i></div></div>
  <div class="ability"><span>スタミナ</span><div><strong id="stamina">40</strong> <b id="stamina-delta"></b></div><div class="meter" aria-hidden="true"><i id="stamina-bar"></i></div></div>
 </div>
-<div class="wheel-wrap" aria-hidden="true"><div class="pointer"></div><div class="wheel" id="wheel"></div><div class="center">練習</div></div>
-<div class="status" id="status" role="status">練習方針を選んで、ルーレットを回そう。</div>
+<div class="track training-track" id="training-track" aria-hidden="true"><div class="runner">🏃</div></div>
+<div class="machine" id="machine" aria-label="練習スロット"><div class="reels">
+ <div class="reel"><span>練習結果</span><strong id="outcome-reel">—</strong></div>
+ <div class="reel"><span>スピード</span><strong id="speed-reel">—</strong></div>
+ <div class="reel"><span>スタミナ</span><strong id="stamina-reel">—</strong></div>
+</div></div>
+<div class="status" id="status" role="status">練習方針を選んで、スロットを回そう。</div>
 <div class="choices" role="group" aria-label="練習方針"><button data-focus="speed" aria-pressed="false">スピード</button><button data-focus="balance" aria-pressed="true">バランス</button><button data-focus="stamina" aria-pressed="false">スタミナ</button></div>
-<button type="button" class="action" id="spin">ルーレットを回す</button></section>
+<p class="focus-hint" id="focus-hint"></p>
+<button type="button" class="action" id="spin">スロットを回す</button></section>
 <section class="panel finish" id="finish" aria-labelledby="result-title" hidden>
 <h2 id="result-title" tabindex="-1"></h2>
-<div id="track" class="track" aria-hidden="true"><div id="runner" class="runner">🏃</div></div>
+<div id="track" class="track" aria-hidden="true"><div id="runner" class="runner"><span>🏃</span></div></div>
 <div class="time" id="time" role="status"></div><p id="report"></p>
 <ol class="history" id="history" aria-label="年代別の記録"></ol>
 <button id="continue" class="action">次へ</button>
@@ -42,13 +50,16 @@ const weights = [15,20,12,20,5,28];
 const stages=['中学','高校','大学','実業団'];
 const meets=['中学初戦','高校の記録会','大学選手権','実業団の最終戦'];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-let state, rotation=0;
-for (const [index,sector] of sectors.entries()) {
- const label=document.createElement('span'); label.className='slice';
- const angle=index*Math.PI/3;
- label.style.left=(50+34*Math.sin(angle))+'%';
- label.style.top=(50-34*Math.cos(angle))+'%';
- label.textContent=sector.name; $('wheel').append(label);
+let state;
+const reels=['outcome','speed','stamina'].map(key=>$(key+'-reel'));
+const hints={
+ speed:'成功時の追加ボーナス　スピード +4',
+ balance:'成功時の追加ボーナス　スピード +2 ／ スタミナ +2',
+ stamina:'成功時の追加ボーナス　スタミナ +4'
+};
+function clearReels(){
+ $('machine').classList.remove('jackpot');
+ for(const reel of reels){reel.textContent='—';reel.parentElement.className='reel';}
 }
 function draw(){
  $('round').textContent=state.round+' / 3'; $('stage').textContent=stages[state.stage]+'編';
@@ -57,45 +68,63 @@ function draw(){
  }
  for(const key of ['speed','stamina']){
   $(key).textContent=state[key];
-  $(key+'-delta').textContent=state.delta[key]?'+'+state.delta[key]:'';
+  $(key+'-delta').textContent=state.delta[key]?'+'+state.delta[key]+'（'+(state[key]-state.delta[key])+' → '+state[key]+'）':'';
   $(key+'-bar').style.width=Math.min(100,state[key]/2)+'%';
  }
  for(const button of choiceButtons){
   button.disabled=state.busy||state.round===3;
   button.setAttribute('aria-pressed',String(button.dataset.focus===state.focus));
  }
+ $('focus-hint').textContent=hints[state.focus];
  $('spin').disabled=state.busy;
- $('spin').textContent=state.busy?'練習中…':state.round===3?'1500mを走る':'ルーレットを回す';
+ $('spin').textContent=state.busy?'練習中…':state.round===3?'1500mを走る':'スロットを回す';
 }
 function reset(){
  state={stage:0,round:0,speed:40,stamina:40,focus:'balance',busy:false,time:'',delta:{},history:[]};
+ clearReels();
  $('finish').hidden=true; $('game').hidden=false;
- $('status').classList.remove('rare'); $('status').textContent='練習方針を選んで、ルーレットを回そう。'; draw();
+ $('status').classList.remove('rare'); $('status').textContent='練習方針を選んで、スロットを回そう。'; draw();
 }
 function spin(){
  if(state.busy)return;
  if(state.round===3){finish();return;}
  let ticket=Math.random()*100,index=0;
  while(index<weights.length-1&&ticket>=weights[index]){ticket-=weights[index];index++;}
- state.busy=true;draw();
- $('status').classList.remove('rare'); $('status').textContent='練習の結果は…';
- const degrees=(360-index*60)%360;
- rotation+=1080+(degrees-rotation%360+360)%360;
- $('wheel').style.transform='rotate('+rotation+'deg)';
- const delay=reduced?0:1270;
+ const sector=sectors[index],bonus=index===2?0:4;
+ const speed=sector.speed+(state.focus==='speed'?bonus:state.focus==='balance'?bonus/2:0);
+ const stamina=sector.stamina+(state.focus==='stamina'?bonus:state.focus==='balance'?bonus/2:0);
+ state.busy=true;state.delta={};draw();clearReels();
+ $('status').classList.remove('rare'); $('status').textContent='練習中…';
+ const values=[sector.name,'+'+speed,'+'+stamina];
+ if(!reduced) $('training-track').classList.add('training');
+ let tick=0;
+ const cycle=reduced?null:window.setInterval(()=>{
+  tick++;
+  for(const [i,reel] of reels.entries()){
+   if(!reel.parentElement.classList.contains('rolling'))continue;
+   const preview=sectors[(tick+i*2)%sectors.length];
+   reel.textContent=i===0?preview.name:'+'+preview[i===1?'speed':'stamina'];
+  }
+ },75);
+ for(const [i,reel] of reels.entries()){
+  if(!reduced)reel.parentElement.classList.add('rolling');
+  window.setTimeout(()=>{
+   reel.textContent=values[i];reel.parentElement.className='reel landed';
+  },reduced?0:600+i*220);
+ }
  window.setTimeout(()=>{
-  const sector=sectors[index],bonus=index===2?0:4;
-  const speed=sector.speed+(state.focus==='speed'?bonus:state.focus==='balance'?bonus/2:0);
-  const stamina=sector.stamina+(state.focus==='stamina'?bonus:state.focus==='balance'?bonus/2:0);
+  if(cycle!==null)window.clearInterval(cycle);
+  $('training-track').classList.remove('training');
   state.speed+=speed;state.stamina+=stamina;state.round++;state.busy=false;
   state.delta={speed,stamina};
   $('status').textContent=sector.name+'！ スピード +'+speed+' ／ スタミナ +'+stamina;
   if(index===0||index===4){
+   $('machine').classList.add('jackpot');
    $('status').classList.add('rare');
    if(!reduced) $('game').animate([{boxShadow:'0 0 0 #ffbe5500'},{boxShadow:'0 0 28px #ffbe55aa'},{boxShadow:'0 0 0 #ffbe5500'}],{duration:680});
   }
   draw();
- },delay);
+ },reduced?0:1070);
 }
 function finish(){
  state.busy=true;
@@ -127,7 +156,7 @@ function finish(){
 }
 $('continue').addEventListener('click',()=>{
  if(state.busy||state.stage===stages.length-1)return;
- state.stage++;state.round=0;state.delta={};
+ state.stage++;state.round=0;state.delta={};clearReels();
  $('finish').hidden=true;$('game').hidden=false;
  $('status').classList.remove('rare'); $('status').textContent=stages[state.stage]+'編スタート！ 能力を引き継ぎます。';
  draw();$('spin').focus();
