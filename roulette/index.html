@@ -7,7 +7,30 @@
 
 .machine{margin:10px 0;padding:9px;border:1px solid #476888;border-radius:14px;background:#071629}.reels{display:grid;grid-template-columns:1fr 1fr 1fr;gap:6px}.reel{overflow:hidden;background:linear-gradient(#c5d8eb,#f5fbff 45%,#d6e5f3);color:#102440;border-radius:7px;text-align:center;padding:6px 1px}.reel span{display:block;font-size:11px;font-weight:800}.reel strong{display:block;font-size:clamp(16px,5vw,23px);line-height:34px;font-variant-numeric:tabular-nums}.reel.rolling .rolling-face{animation:roll var(--reel-step) ease-out both}.reel.landed strong{animation:land .24s ease-out}.growth{color:var(--cyan);font-weight:800}.training-track{height:48px;margin:9px 0;border-right:0}.training-track .runner{left:42%;top:2px;font-size:29px}.training-track.training{animation:lanes .6s linear infinite;background:repeating-linear-gradient(90deg,#ad5147 0 48px,#bf6155 49px 50px)}.training-track.training .runner{animation:stride .22s ease-in-out infinite alternate}.track.running .runner>span{display:block;animation:stride .22s ease-in-out infinite alternate}.focus-hint{font-size:13px;color:#b9d0e3;margin:0 0 10px}@keyframes roll{from{transform:translateY(-15px);opacity:.5}65%,to{transform:translateY(0);opacity:1}}@keyframes land{50%{transform:scale(1.13)}}@keyframes stride{to{translate:3px -4px;rotate:7deg}}@keyframes lanes{to{background-position:-50px 0}}@media(prefers-reduced-motion:reduce){.training-track.training,.training-track.training .runner,.track.running .runner>span,.reel.rolling strong,.reel.landed strong{animation:none}}
 .machine{position:relative;--result:#88a5c1}.machine[data-grade="1"]{--result:#adbac8}.machine[data-grade="2"]{--result:#8bbfff}.machine[data-grade="3"]{--result:#68efd0}.machine[data-grade="4"]{--result:#ffd277}.machine[data-grade="5"]{--result:#e8abff}.machine[data-grade]{border-color:var(--result);box-shadow:0 0 15px color-mix(in srgb,var(--result) 28%,transparent)}.machine[data-grade] .reel:first-child{background:linear-gradient(#f5fbff,var(--result))}#outcome-reel{font-size:clamp(12px,3.7vw,20px)}.grade{display:flex;justify-content:center;align-items:center;gap:8px;margin-top:8px;color:var(--result);font-weight:800;font-size:13px}.grade-bar{display:flex;gap:3px}.grade-bar i{width:13px;height:6px;background:#324761;border-radius:2px}.grade-bar i.on{background:var(--result)}.cutin{position:absolute;z-index:2;inset:6px;display:grid;place-content:center;gap:5px;pointer-events:none;color:#0a1628;text-shadow:0 1px #fff8;border:2px solid white;border-radius:9px;background:repeating-linear-gradient(115deg,#fff5 0 7px,transparent 8px 18px),linear-gradient(105deg,#fff,var(--result) 58%,#fff);animation:cutin .94s both}.cutin strong{font-size:clamp(26px,7vw,40px);line-height:1;font-weight:950;letter-spacing:.12em}.cutin span{font-size:13px;font-weight:800}@keyframes cutin{0%{opacity:0;transform:translateX(-12%) skewX(-9deg)}18%,76%{opacity:1;transform:translateX(0) skewX(0)}100%{opacity:0;transform:translateX(10%) skewX(-9deg)}}
-header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margin:5px 0;font-size:20px}.app-promo{margin-top:15px;padding:15px;text-align:center;border-radius:14px;border:1px solid #5481ac;background:linear-gradient(135deg,#1b4064,#102440)}.app-promo strong{font-size:23px}.finish:not([hidden])+.app-promo{display:none}.app-promo .store{margin-top:10px}.track.running .runner{animation:race 4.6s linear forwards}@keyframes race{41.3%{left:63%}to{left:85%}}.track.kicking .runner span{filter:drop-shadow(0 0 5px #ffc948)}#race-cue{min-height:3.2em;font-weight:750}#race-controls.ready #kick{background:var(--gold)}@media(prefers-reduced-motion:reduce){.track.running .runner{animation:none}}
+header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margin:5px 0;font-size:20px}.app-promo{margin-top:15px;padding:15px;text-align:center;border-radius:14px;border:1px solid #5481ac;background:linear-gradient(135deg,#1b4064,#102440)}.app-promo strong{font-size:23px}.finish:not([hidden])+.app-promo{display:none}.app-promo .store{margin-top:10px}
+.race-scene{position:relative;height:166px;margin:12px 0 8px;border:1px solid #527d9b;border-radius:12px;overflow:hidden;background:linear-gradient(#163a60,#3d7493 36%,#286056 36%,#286056 42%,#ac4d42 42%);isolation:isolate}
+.race-scene::before{content:"";position:absolute;inset:42% 0 0;background:repeating-linear-gradient(transparent 0 22px,#fff8 23px 24px)}
+.race-scene::after{content:"";position:absolute;inset:42% auto 0 88%;width:10px;background:conic-gradient(#fff 25%,#19283d 0 50%,#fff 0 75%,#19283d 0) 0 0/10px 10px}
+.bleachers{position:absolute;inset:22% -12px auto;height:27px;transform:skewX(-12deg);background:repeating-linear-gradient(90deg,#85bbce 0 3px,#203d55 3px 7px);border-block:4px solid #2d5171;opacity:.65}
+.sprinter{position:absolute;z-index:1;left:6%;top:var(--lane);width:25px;height:28px;transform:translateX(-50%);color:var(--kit);filter:drop-shadow(0 2px 1px #301a29aa)}
+.sprinter.player{z-index:2}.sprinter.player::after{content:"";position:absolute;left:10px;top:-6px;border:4px solid transparent;border-top-color:#fff4a7}
+.athlete{position:absolute;inset:0}.athlete i{position:absolute;display:block;border-radius:8px}
+.athlete .head{width:8px;height:9px;left:14px;top:0;background:#ffbd88;border-top:3px solid #242639}
+.athlete .body{width:8px;height:13px;left:10px;top:8px;background:currentColor;transform:rotate(24deg)}
+.athlete .arm,.athlete .leg{transform-origin:50% 2px;transform:rotate(33deg)}
+.athlete .arm{width:3px;height:10px;left:13px;top:8px;background:#ffc69a}
+.athlete .leg{width:4px;height:12px;left:10px;top:17px;background:#18283e;border-bottom:3px solid #ecf6ff}
+.athlete .far{filter:brightness(.7);transform:rotate(-30deg)}
+.race-scene.running .sprinter{animation:run-lane var(--run-time) linear both}
+.race-scene.running .athlete{animation:runner-bob .24s ease-in-out infinite alternate}
+.race-scene.running .arm,.race-scene.running .leg{animation:stride-cycle .26s ease-in-out infinite alternate}
+.race-scene.running .far{animation-direction:alternate-reverse}
+.race-scene.finished .sprinter{left:88%}.race-scene.finished{box-shadow:inset 0 0 0 2px #ffcf75}
+.race-caption{min-height:1.5em;margin:0;color:#c8e8f3;font-weight:750}
+@keyframes run-lane{0%{left:6%}35%{left:var(--mid)}72%{left:var(--late)}100%{left:88%}}
+@keyframes stride-cycle{from{rotate:-45deg}to{rotate:45deg}}
+@keyframes runner-bob{to{translate:0 -3px}}
+@media(prefers-reduced-motion:reduce){.race-scene.running .sprinter,.race-scene.running .athlete,.race-scene.running .arm,.race-scene.running .leg{animation:none}}
 </style></head>
 <body><main><header><h1 class="brand">蒼のストライド</h1><h2 class="web-title">育成ルーレット</h2><p>各年代で3回練習。中学から実業団まで走り抜けよう。</p></header>
 <section class="panel" id="game" aria-label="ルーレット育成">
@@ -31,12 +54,9 @@ header .brand{font-size:clamp(32px,9.5vw,46px);line-height:1.15}.web-title{margi
 <button type="button" class="action" id="spin">スロットを回す</button></section>
 <section class="panel finish" id="finish" aria-labelledby="result-title" hidden>
 <h2 id="result-title" tabindex="-1"></h2>
-<div id="track" class="track" aria-hidden="true"><div id="runner" class="runner"><span>🏃</span></div></div>
-<div class="time" id="time" role="status"></div><p id="report"></p>
-<div id="race-controls" hidden>
-<p id="race-cue" role="status"></p>
-<button id="kick" class="action" type="button" aria-describedby="race-cue">スパート</button>
-</div>
+<div id="track" class="race-scene" aria-hidden="true"><div class="bleachers"></div><div id="race-field"></div></div>
+<p id="race-cue" class="race-caption" role="status"></p>
+<div class="time" id="time"></div><p id="report"></p>
 <ol class="history" id="history" aria-label="年代別の記録"></ol>
 <button id="continue" class="action">次へ</button>
 <div id="complete" hidden><div class="app-promo"><strong>蒼のストライド</strong><p>次はトラック・駅伝・マラソンへ。iPhone版で自分の選手を育てよう。</p><a class="store" href="https://apps.apple.com/jp/app/id6827359750">App Storeで見る</a></div><div class="end-buttons"><button id="retry" class="secondary">もう一度</button><button id="share" class="secondary">結果をシェア</button></div></div>
@@ -61,15 +81,6 @@ const stages=['中学','高校','大学','実業団'];
 const meets=['中学初戦','高校の記録会','大学選手権','実業団の最終戦'];
 const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
 let state;
-let racePhase;
-let kickResult;
-$('kick').addEventListener('click',()=>{
- if(racePhase!=='early'&&racePhase!=='ready')return;
- kickResult=racePhase;
- $('kick').disabled=true;
- $('track').classList.add('kicking');
- $('race-cue').textContent=kickResult==='ready'?'残り400mからスパート！':'早めに仕掛けた！ スタミナで粘ろう。';
-});
 const reels=['outcome','speed','stamina'].map(key=>$(key+'-reel'));
 const hints={
  speed:'成功時の追加ボーナス　スピード +4',
@@ -168,33 +179,52 @@ function finish(){
  state.busy=true;
  $('game').hidden=true; $('finish').hidden=false; $('complete').hidden=true; $('continue').hidden=true;
  $('result-title').textContent=meets[state.stage]+' · 1500m'; $('result-title').focus();
- $('time').textContent='スタート！'; $('report').textContent=''; $('history').hidden=true;
- $('track').className='track running';
- racePhase=reduced?'ready':'early';kickResult=null;
- $('race-controls').hidden=false;$('race-controls').classList.toggle('ready',reduced);
- $('kick').disabled=false;
- $('race-cue').textContent=reduced?'残り400m！ スパートで仕掛けよう。':'残り400mの合図を待ってスパート！';
- if(!reduced) window.setTimeout(()=>{
-  racePhase='ready';$('race-controls').classList.add('ready');
-  if(!kickResult)$('race-cue').textContent='残り400m！ 今だ、スパート！';
- },1900);
+ $('time').textContent=''; $('report').textContent=''; $('history').hidden=true;
+ const track=$('track');
+ const cue=$('race-cue');
+ const growth=(state.speed-40)*0.62+(state.stamina-40)*0.53;
+ const seconds=320-100*(1-Math.exp(-growth/82))-state.stage*3;
+ const hundredths=Math.round(seconds*100);
+ const benchmark=313-state.stage*23;
+ const racers=[
+  {seconds:benchmark+Math.random()*8-4,kit:'#ff8f79',mid:37,late:67},
+  {seconds,kit:'#66e9e0',mid:34,late:63,player:true},
+  {seconds:benchmark-6+Math.random()*8,kit:'#ffc75b',mid:32,late:65},
+  {seconds:benchmark+5+Math.random()*8,kit:'#cd99ff',mid:33,late:60}
+ ];
+ const rank=1+racers.filter(racer=>racer.seconds<seconds).length;
+ const fastest=Math.min(...racers.map(racer=>racer.seconds));
+ const athletes=racers.map((racer,index)=>{
+  const runner=document.createElement('div');
+  runner.className=racer.player?'sprinter player':'sprinter';
+  runner.style.setProperty('--lane',(69+index*22)+'px');
+  runner.style.setProperty('--kit',racer.kit);
+  runner.style.setProperty('--mid',racer.mid+'%');
+  runner.style.setProperty('--late',racer.late+'%');
+  const duration=Math.round(3450+(racer.seconds-fastest)*36);
+  runner.style.setProperty('--run-time',duration+'ms');
+  runner.innerHTML='<span class="athlete"><i class="arm far"></i><i class="leg far"></i><i class="body"></i><i class="head"></i><i class="arm"></i><i class="leg"></i></span>';
+  return runner;
+ });
+ track.className='race-scene';
+ $('race-field').replaceChildren(...athletes);
+ cue.textContent=reduced?'ゴール！':'スタート！';
+ if(!reduced){
+  track.classList.add('running');
+  window.setTimeout(()=>{cue.textContent='各選手がペースを上げる';},1050);
+  window.setTimeout(()=>{cue.textContent='最終直線！';},2450);
+ }
  window.setTimeout(()=>{
-  const growth=(state.speed-40)*0.62+(state.stamina-40)*0.53;
-  racePhase='finished';$('race-controls').hidden=true;
-  const kickBonus=kickResult==='ready'?1.4+(state.speed-40)*.013+(state.stamina-40)*.009
-   :kickResult==='early'?.35+(state.stamina-40)*.009:0;
-  const seconds=320-100*(1-Math.exp(-growth/82))-state.stage*3-kickBonus;
-  const hundredths=Math.round(seconds*100);
+  cue.textContent='ゴール！ '+rank+'着 / '+racers.length+'人';
   state.time=Math.floor(hundredths/6000)+':'+((hundredths%6000)/100).toFixed(2).padStart(5,'0');
   const previous=state.history.at(-1);
   state.history.push({stage:stages[state.stage],time:state.time,hundredths});
-  $('track').className='track finished';
+  track.className='race-scene finished';
   $('time').textContent=state.time;
   const change=previous?previous.hundredths-hundredths:0;
   const comparison=!previous?'初記録':change===0?'前回と同タイム'
    :'前回より '+(Math.abs(change)/100).toFixed(2)+'秒'+(change>0?'短縮':'遅れ');
-  const kickSummary=kickResult==='ready'?'残り400mでスパート':kickResult==='early'?'早めにスパート':'スパートなし';
-  $('report').textContent=comparison+' ／ '+kickSummary;
+  $('report').textContent=comparison;
   $('history').replaceChildren();
   for(const result of state.history){
    const item=document.createElement('li'),age=document.createElement('span'),time=document.createElement('b');
@@ -204,7 +234,7 @@ function finish(){
   $('complete').hidden=!final; $('continue').hidden=final;
   if(!final) $('continue').textContent=stages[state.stage+1]+'へ進む';
   state.busy=false;
- },reduced?3500:4600);
+ },reduced?0:Math.round(3450+(Math.max(...racers.map(racer=>racer.seconds))-fastest)*36));
 }
 $('continue').addEventListener('click',()=>{
  if(state.busy||state.stage===stages.length-1)return;
